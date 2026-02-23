@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FocusFlow - Student Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>FocusFlow</h1>
+  <button id="themeToggle">🌙</button>
+</header>
+
+<div class="container">
+
+  <!-- Tasks -->
+  <div class="card">
+    <h2>Tasks</h2>
+    <input type="text" id="taskInput" placeholder="Add new task">
+    <button onclick="addTask()">Add</button>
+    <ul id="taskList"></ul>
+    <button onclick="exportTasks()">Export Tasks</button>
+  </div>
+
+  <!-- Pomodoro -->
+  <div class="card">
+    <h2>Pomodoro</h2>
+    <h3 id="timer">25:00</h3>
+    <button onclick="startTimer()">Start</button>
+    <button onclick="pauseTimer()">Pause</button>
+    <button onclick="resetTimer()">Reset</button>
+  </div>
+
+  <!-- Goals -->
+  <div class="card">
+    <h2>Goal Tracker</h2>
+    <input type="number" id="goalInput" placeholder="Target Hours">
+    <input type="number" id="progressInput" placeholder="Completed Hours">
+    <button onclick="updateGoal()">Update</button>
+    <div class="progress-bar">
+      <div id="progressFill"></div>
+    </div>
+  </div>
+
+  <!-- Streak -->
+  <div class="card">
+    <h2>🔥 Daily Streak</h2>
+    <h3 id="streakCount">0 Days</h3>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
